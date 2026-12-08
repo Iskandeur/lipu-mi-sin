@@ -4,6 +4,7 @@
   var T = {
     en: {
       /* titres de la liste du blog (index.html) : un par article, dans la langue de l'article */
+      "post_genexis": "From one scam email to 97 fibre gateways listed as spam sources",
       "post_ombres": "Everyone sees only one shadow",
       "post_vote": "“Vote for Sophie”: anatomy of a WhatsApp scam",
       "post_brixhub": "BrixHub: the search engine for your stolen data",
@@ -36,6 +37,8 @@
       "n7": "how old?",
       "t7": "game · age guessing",
       "p7": "Guess a stranger's age from a photo, learn where your eye is biased, then challenge a friend: same photos, highest score wins.",
+      "t8": "tool · private AI",
+      "p8": "Compare AI models and providers by who can read your prompts, quality, refusals and price, private and uncensored (abliterated) models included. A privacy claim counts only if the provider's own page says it.",
       "try": "Try it",
       "code": "Code",
       "more": "Everything else, unsorted →",
@@ -55,6 +58,7 @@
     },
     fr: {
       /* titres de la liste du blog (index.html) : un par article, dans la langue de l'article */
+      "post_genexis": "D'un e-mail d'arnaque à 97 passerelles fibre listées comme sources de spam",
       "post_ombres": "Chacun ne voit qu'une ombre",
       "post_vote": "« Vote pour Sophie » : autopsie d'une arnaque WhatsApp",
       "post_brixhub": "BrixHub : le moteur de recherche de vos données volées",
@@ -87,6 +91,8 @@
       "n7": "quel âge ?",
       "t7": "jeu · estimation d'âge",
       "p7": "Devine l'âge d'un inconnu sur une photo, repère tes biais, puis défie un ami : mêmes photos, le meilleur score gagne.",
+      "t8": "outil · IA privée",
+      "p8": "Compare les modèles d'IA et leurs fournisseurs : qui peut lire tes requêtes, qualité, refus et prix, y compris les modèles privés et débridés (abliterated). Une promesse de confidentialité ne compte que si la page du fournisseur la dit.",
       "try": "Essayer",
       "see": "Voir la page",
       "code": "Code",
@@ -106,6 +112,7 @@
     },
     es: {
       /* titres de la liste du blog (index.html) : un par article, dans la langue de l'article */
+      "post_genexis": "De un correo de estafa a 97 pasarelas de fibra listadas como fuentes de spam",
       "post_ombres": "Cada uno solo ve una sombra",
       "post_vote": "«Vota por Sophie»: autopsia de una estafa de WhatsApp",
       "post_brixhub": "BrixHub: el buscador de sus datos robados",
@@ -138,6 +145,8 @@
       "n7": "¿qué edad?",
       "t7": "juego · estimar la edad",
       "p7": "Adivina la edad de un desconocido en una foto, descubre tus sesgos y reta a un amigo: mismas fotos, gana la mejor puntuación.",
+      "t8": "herramienta · IA privada",
+      "p8": "Compara modelos de IA y proveedores: quién puede leer tus peticiones, calidad, rechazos y precio, incluidos los modelos privados y sin censura (abliterated). Una promesa de privacidad solo cuenta si la propia página del proveedor la dice.",
       "try": "Probar",
       "code": "Código",
       "more": "Todo lo demás, a granel →",
@@ -157,6 +166,7 @@
     },
     it: {
       /* titres de la liste du blog (index.html) : un par article, dans la langue de l'article */
+      "post_genexis": "Da una e-mail truffa a 97 gateway in fibra elencati come fonti di spam",
       "post_ombres": "Ognuno vede una sola ombra",
       "post_vote": "« Vota per Sophie »: autopsia di una truffa WhatsApp",
       "post_brixhub": "BrixHub: il motore di ricerca dei vostri dati rubati",
@@ -189,6 +199,8 @@
       "n7": "quanti anni?",
       "t7": "gioco · stimare l'età",
       "p7": "Indovina l'età di uno sconosciuto da una foto, scopri i tuoi pregiudizi e sfida un amico: stesse foto, vince il punteggio più alto.",
+      "t8": "strumento · IA privata",
+      "p8": "Confronta modelli di IA e fornitori: chi può leggere le tue richieste, qualità, rifiuti e prezzo, compresi i modelli privati e senza censura (abliterated). Una promessa di privacy conta solo se la pagina del fornitore la riporta.",
       "try": "Provalo",
       "code": "Codice",
       "more": "Tutto il resto, alla rinfusa →",
@@ -207,6 +219,7 @@
       "see": "Vedi la pagina"
     },
     ru: {
+      "post_genexis": "От одного мошеннического письма к 97 оптоволоконным шлюзам в списках источников спама",
       "post_ombres": "Каждый видит лишь одну тень",
       "post_vote": "«Проголосуй за Софи»: вскрытие мошенничества в WhatsApp",
       "post_brixhub": "BrixHub: поисковик по вашим украденным данным",
@@ -239,6 +252,8 @@
       "n7": "сколько лет?",
       "t7": "игра · угадай возраст",
       "p7": "Угадай возраст незнакомца по фото, узнай, где ты ошибаешься, и брось вызов другу: те же фото, побеждает лучший счёт.",
+      "t8": "инструмент · приватный ИИ",
+      "p8": "Сравнивает модели ИИ и провайдеров: кто может читать твои запросы, качество, отказы и цена, включая приватные модели и модели без цензуры (abliterated). Заявление о приватности засчитывается, только если оно есть на странице самого провайдера.",
       "try": "Попробовать",
       "code": "Код",
       "more": "Всё остальное, без разбору →",
@@ -257,6 +272,7 @@
       "see": "Смотреть страницу"
     },
     ar: {
+      "post_genexis": "من رسالة احتيال واحدة إلى 97 بوابة ألياف ضوئية مدرجة كمصادر للبريد المزعج",
       "post_ombres": "كلٌّ منّا لا يرى إلا ظلًّا",
       "post_vote": "« صوّتوا لصوفي »: تشريح عملية احتيال على واتساب",
       "post_brixhub": "BrixHub: محرك البحث عن بياناتك المسروقة",
@@ -289,6 +305,8 @@
       "n7": "كم العمر؟",
       "t7": "لعبة · تخمين العمر",
       "p7": "خمّن عمر شخص غريب من صورته، واكتشف أين ينحاز تقديرك، ثم تحدَّ صديقًا: الصور نفسها، ويفوز صاحب أعلى نتيجة.",
+      "t8": "أداة · ذكاء اصطناعي خاص",
+      "p8": "يقارن نماذج الذكاء الاصطناعي ومزوّديها: من يستطيع قراءة طلباتك، والجودة، وحالات الرفض، والسعر، بما في ذلك النماذج الخاصة وغير الخاضعة للرقابة (abliterated). لا يُحتسب ادعاء الخصوصية إلا إذا ورد في صفحة المزوّد نفسه.",
       "try": "جرّبه",
       "code": "الكود",
       "more": "كل الباقي، بلا ترتيب ←",
@@ -307,6 +325,7 @@
       "see": "شاهد الصفحة"
     },
     ja: {
+      "post_genexis": "1通の詐欺メールから、スパム送信元として登録された光回線ゲートウェイ97台へ",
       "post_ombres": "誰もが見ているのは、ひとつの影だけ",
       "post_vote": "「ソフィーに投票を」：WhatsApp詐欺の解剖",
       "post_brixhub": "BrixHub：盗まれたあなたのデータの検索エンジン",
@@ -339,6 +358,8 @@
       "n7": "何歳？",
       "t7": "ゲーム · 年齢当て",
       "p7": "写真から知らない人の年齢を当てて、自分の思い込みを知り、友達に挑戦しよう。同じ写真で、高得点の人が勝ち。",
+      "t8": "ツール · プライベートAI",
+      "p8": "AIモデルとプロバイダーを比較します。プロンプトを誰が読めるか、品質、拒否の多さ、価格。プライベートモデルや検閲なし（abliterated）のモデルも対象です。プライバシーの主張は、プロバイダー自身のページに書かれている場合だけ数えます。",
       "try": "試す",
       "code": "コード",
       "more": "そのほか全部、順不同 →",
@@ -357,6 +378,7 @@
       "see": "ページを見る"
     },
     zh: {
+      "post_genexis": "从一封诈骗邮件到 97 台被列为垃圾邮件源的光纤网关",
       "post_ombres": "每个人只看到一个影子",
       "post_vote": "“给 Sophie 投一票”：一起 WhatsApp 骗局的解剖",
       "post_brixhub": "BrixHub：专查你被盗数据的搜索引擎",
@@ -389,6 +411,8 @@
       "n7": "几岁？",
       "t7": "游戏 · 猜年龄",
       "p7": "看照片猜陌生人的年龄，找出自己的偏差，再向朋友发起挑战：同样的照片，得分最高者胜。",
+      "t8": "工具 · 私密 AI",
+      "p8": "比较 AI 模型和服务商：谁能读到你的提示词、质量、拒答情况和价格，涵盖私有模型和无审查（abliterated）模型。隐私声明只有在服务商自己的页面上找到原文时才算数。",
       "try": "试试",
       "code": "代码",
       "more": "其余的，没整理 →",
@@ -408,6 +432,7 @@
     },
     id: {
       /* titres de la liste du blog (index.html) : un par article, dans la langue de l'article */
+      "post_genexis": "Dari satu email penipuan ke 97 gateway fiber yang terdaftar sebagai sumber spam",
       "post_ombres": "Setiap orang hanya melihat satu bayangan",
       "post_vote": "\"Pilih Sophie\" : otopsi sebuah penipuan WhatsApp",
       "post_brixhub": "BrixHub: mesin pencari data curian Anda",
@@ -440,6 +465,8 @@
       "n7": "berapa usia?",
       "t7": "game · tebak usia",
       "p7": "Tebak usia orang asing dari foto, cari tahu di mana tebakanmu bias, lalu tantang teman: foto yang sama, skor tertinggi menang.",
+      "t8": "alat · AI privat",
+      "p8": "Bandingkan model AI dan penyedianya: siapa yang bisa membaca prompt kamu, kualitas, penolakan, dan harga, termasuk model privat dan tanpa sensor (abliterated). Klaim privasi hanya dihitung jika kalimatnya ada di halaman penyedia sendiri.",
       "try": "Coba",
       "code": "Kode",
       "more": "Sisanya, acak-acakan →",
@@ -487,6 +514,8 @@
       "n7": "sike nanpa seme?",
       "t7": "musi",
       "p7": "sina lukin e sitelen jan, sina alasa e nanpa sike ona. jan pona li musi sama: sitelen sama, nanpa wawa li ken.",
+      "t8": "ilo",
+      "p8": "ilo ni li pana e sona ni: jan seme li ken lukin e toki sina tawa ilo sona. ilo sona li pona ala pona.",
       "try": "o lukin",
       "code": "nasin",
       "more": "ijo ante ale →",
