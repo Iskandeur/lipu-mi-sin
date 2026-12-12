@@ -21,7 +21,7 @@ A post is born in French (`site/blog/<slug>.html`, the canonical file) together 
 2. one `<li>` at the top of the `#posts` list in `site/index.html`, with `data-post` / `data-langs` and the title as `data-i="post_<slug>"`;
 3. `"post_<slug>"` added to the `en`, `fr`, `es`, `it`, `ru`, `ar`, `ja`, `zh` and `id` blocks of `site/i18n.js`, then the `?v=` of
    `i18n.js` raised in `site/index.html`. The home page then shows the title in the visitor's language and links straight to the
-   matching version (the tenth language of the home page, toki pona, falls back to French);
+   matching version (toki pona, the tenth language of the home page and listed in its selector as `TOK`, has no articles: its `post_` titles and its links stay on French. Every other string of the home page, new ones included, must also be added to the `tok` block of `i18n.js`);
 4. any text a post's own script prints (like `site/blog/ombres-txt.js`) translated too, plural forms included.
 
 If a translation cannot ship with the post, open a ticket that names the missing languages and put `data-langs` to what exists:
