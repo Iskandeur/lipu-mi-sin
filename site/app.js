@@ -26,7 +26,7 @@
     greet.classList.add("flip");
     setTimeout(function () { greet.textContent = T[l].greet; greet.lang = l; greet.dir = I.RTL[l] ? "rtl" : "ltr"; greet.classList.remove("flip"); }, reduce ? 0 : 250);
   }
-  function enterToki() { if (window.SOUND) SOUND.chime(); setLang("tok", true); showGreet("tok"); toast(T.tok.found); }
+  function enterToki() { if (window.SOUND) SOUND.chime(); setLang("tok"); showGreet("tok"); toast(T.tok.found); }
   greet.addEventListener("click", function () {
     var now = Date.now(); taps = taps.filter(function (t) { return now - t < 1600; }); taps.push(now);
     if (taps.length >= 5) { taps = []; enterToki(); return; }
