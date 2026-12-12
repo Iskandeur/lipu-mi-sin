@@ -23,6 +23,7 @@
     var q = (location.search.match(/[?&]lang=([a-z]{2,3})/i) || [])[1];
     if (q) { q = q.toLowerCase(); if (NAMES[q]) return q; }
     var s = saved("lang"); if (s && NAMES[s]) return s;
+    if (s === "tok") return "fr"; /* toki pona has no articles: French, the canonical text */
     var list = navigator.languages || [navigator.language || "fr"];
     for (var i = 0; i < list.length; i++) {
       var b = String(list[i]).toLowerCase().split("-")[0];

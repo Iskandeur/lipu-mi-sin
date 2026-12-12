@@ -11,31 +11,29 @@
   }
 
   /* ---------- language ---------- */
-  var sel = $("#lang"), prev = "en";
+  var sel = $("#lang");
   function setLang(l, save) {
-    if (l !== "tok") prev = l;
     I.apply(l);
-    if (l !== "tok") sel.value = l;
-    if (save) I.keep("lang", l === "tok" ? undefined : l);
+    sel.value = l;
+    if (save) I.keep("lang", l);
     updateCount();
   }
   sel.addEventListener("change", function () { setLang(sel.value, true); });
 
-  /* the greeting goes around his languages; five quick taps open the tenth */
-  var greet = $("#greet"), order = ["en", "fr", "es", "it", "ru", "ar", "ja", "zh", "id"], gi = 0, taps = [];
+  /* the greeting goes around his languages; five quick taps (or typing "toki") jump to toki pona */
+  var greet = $("#greet"), order = ["en", "fr", "es", "it", "ru", "ar", "ja", "zh", "id", "tok"], gi = 0, taps = [];
   function showGreet(l) {
     greet.classList.add("flip");
     setTimeout(function () { greet.textContent = T[l].greet; greet.lang = l; greet.dir = I.RTL[l] ? "rtl" : "ltr"; greet.classList.remove("flip"); }, reduce ? 0 : 250);
   }
-  function enterToki() { if (window.SOUND) SOUND.chime(); setLang("tok"); greet.textContent = "toki"; greet.lang = "tok"; greet.dir = "ltr"; toast(T.tok.found); }
+  function enterToki() { if (window.SOUND) SOUND.chime(); setLang("tok", true); showGreet("tok"); toast(T.tok.found); }
   greet.addEventListener("click", function () {
-    if (I.lang === "tok") { setLang(prev); return; }
     var now = Date.now(); taps = taps.filter(function (t) { return now - t < 1600; }); taps.push(now);
     if (taps.length >= 5) { taps = []; enterToki(); return; }
     gi = (gi + 1) % order.length; showGreet(order[gi]);
   });
   if (!reduce) setInterval(function () {
-    if (I.lang === "tok" || document.hidden) return;
+    if (document.hidden) return;
     gi = (gi + 1) % order.length; showGreet(order[gi]);
   }, 2400);
 
@@ -233,7 +231,7 @@
     el.textContent = knocked ? (T[I.lang] || T.en).count.replace("{n}", knocked) : "";
   }
 
-  /* typing drops letters too; typing t-o-k-i opens the tenth language */
+  /* typing drops letters too; typing t-o-k-i switches to toki pona */
   var typed = "";
   document.addEventListener("keydown", function (e) {
     if (e.ctrlKey || e.metaKey || e.altKey || e.key.length !== 1) return;
@@ -248,7 +246,7 @@
   window.addEventListener("resize", function () { var w = yard.getBoundingClientRect().width; if (Math.abs(w - rw) > 40) { rw = w; layout(); draw(); } });
 
   setLang(I.lang, false);
-  if (I.lang === "tok") { greet.textContent = "toki"; greet.lang = "tok"; } else showGreet(I.lang);
+  showGreet(I.lang);
   gi = Math.max(0, order.indexOf(I.lang));
   rw = yard.getBoundingClientRect().width; layout(); draw();
   /* the letters are drawn in the display font: lay them out again once it has arrived */
